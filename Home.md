@@ -13,5 +13,5 @@ https://github.com/Toxblh/samsung-tv-control/blob/master/src/keys.ts
 Samsung developer documentation, has some but not many key codes:
 https://developer.samsung.com/smarttv/develop/legacy-platform-library/ref00006/tvkeyvalue_object.html
 
-Samsun TV Bindings on openhab, has a large list of key codes:
+Samsung TV Bindings on openhab, has a large list of key codes:
 https://docs.openhab.org/v2.1/addons/bindings/samsungtv1/readme.html
