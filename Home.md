@@ -15,12 +15,19 @@ My curl command for my Apple TV switch on is:
 xxx
 
 ### Turning Off
-turning off the TV can happen via the remote control command over the LAN. The most common key code to turn off the TV or HT is:
-TV: KEY_POWEROFF
-HT: BD_POWER
+Turning off the TV can happen via the remote control command over the LAN. The most common key code to turn off the TV or HT is:
+* TV: KEY_POWEROFF
+* HT: BD_KEY_POWER
 
-## Links to Key Codes
 
+
+## Key Codes
+
+### SOURCE Key Code
+The TV uses KEY_SOURCE, but the HT ignores this command.
+Unfortunately, I do not know the key code for the Home Theater SOURCE button. If anyone knows it, please let me know.
+
+### Sites Listing Key Codes
 SamyGo, an old but good site for Samsung key codes:
 https://wiki.samygo.tv/index.php?title=Key_codes
 
