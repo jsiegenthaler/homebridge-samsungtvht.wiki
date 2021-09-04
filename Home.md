@@ -2,7 +2,24 @@ Welcome to the homebridge-samsungtvht wiki!
 
 # Useful Resources:
 
-## Key Codes
+## Power Control
+### Turning On
+Most of the Samsung TVs that this plugin work with switch off their Ethernet pert when turned off, so you cannot use a LAN-based remote control to turn them on.
+The only way to turn the TV on is with HDMI-CEC.
+If you have a raspberry pi connected to a spare HDMI-CEC port, then you can use the cec-client to turn on the TV over HDMI-CEC. 
+The command to turn on the TV is:
+xxx
+
+If you have an Apple TV connected to your TV, you can install the [homebridge-apple-tv-remote](https://github.com/lukasroegner/homebridge-apple-tv-) plugin, and then use a switch in homebridge to turn on (wake) the Apple TV. Homebridge can then be controlled by a curl command.
+My curl command for my Apple TV switch on is:
+xxx
+
+### Turning Off
+turning off the TV can happen via the remote control command over the LAN. The most common key code to turn off the TV or HT is:
+TV: KEY_POWEROFF
+HT: BD_POWER
+
+## Links to Key Codes
 
 SamyGo, an old but good site for Samsung key codes:
 https://wiki.samygo.tv/index.php?title=Key_codes
