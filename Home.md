@@ -4,7 +4,7 @@ Welcome to the homebridge-samsungtvht wiki!
 
 ## Power Control
 ### Turning On
-Most of the Samsung TVs that this plugin work with switch off their Ethernet pert when turned off, so you cannot use a LAN-based remote control to turn them on.
+Most of the Samsung TVs that this plugin work with switch off their Ethernet port when turned off, so you cannot use a LAN-based remote control to turn them on.
 The only way to turn the TV on is with HDMI-CEC.
 If you have a raspberry pi connected to a spare HDMI-CEC port, then you can use the cec-client to turn on the TV over HDMI-CEC. 
 The command to turn on the TV is:
