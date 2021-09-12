@@ -35,17 +35,16 @@ Turning off the TV can happen via the remote control command over the LAN. The m
 ## Key Codes
 
 ### SOURCE Key Code
-On my D5000 TV (and likely other D-series)
+Tested and working on my D5000 TV (and likely other D-series)
 * KEY_SOURCE - each press selects the next **SOURCE**
 * KEY_HDMI - each press selects the next **HDMI** input
 * KEY_AV1 - selects the **Ext.** input (and not AV, as indicated by the key code)
 * KEY_PCMODE - selects the **PC** input
-* KEY_TV - selects the **TV** input (analog TV)
+* KEY_TV - selects the **TV** input (the TV tuner as used for analog or digital TV)
 
-TODO: To provide full flexibility of inputs, you should be able to configure the inputs in the config.json
+Unfortunately, I do not know the SOURCE key code for the Home Theater SOURCE button. If anyone knows it, please let me know.
 
-Unfortunately, I do not know the key codes for the Home Theater SOURCE button. If anyone knows it, please let me know.
-
+To cycle through multiple inputs when SOURCE is selected in the same manner as the TV remote control does, configure two inputs as SOURCE so you can switch between them to send the key code. Name them something like Source and Source Next.
 
 ### Sites Listing Key Codes
 SamyGo, an old but good site for Samsung key codes:
