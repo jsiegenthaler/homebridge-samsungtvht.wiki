@@ -54,23 +54,23 @@ Tested and working on my D5000 TV and my HT-D6500 Home Theater:
 
 ### Menu and Navigation Control Key Codes
 Tested and working on my D5000 TV and my HT-D6500 Home Theater:
-KEY_MENU - show the menu
-KEY_LEFT, KEY_RIGHT, KEY_UP, KEY_DOWN - the navigation arrow buttons
-KEY_ENTER - select a current item
-KEY_TOOLS - show the tools popup screen
-KEY_INFO - show the info popup screen
-KEY_EXIT - exit out of a current screen
-KEY_RETURN - return from a current screen
+* KEY_MENU - show the menu
+* KEY_LEFT, KEY_RIGHT, KEY_UP, KEY_DOWN - the navigation arrow buttons
+* KEY_ENTER - select a current item
+* KEY_TOOLS - show the tools popup screen
+* KEY_INFO - show the info popup screen
+* KEY_EXIT - exit out of a current screen
+* KEY_RETURN - return from a current screen
 
 Note that the HT doesn't let you use the EXIT key to exit from a menu, you have to select an input to close the menu.
 
 ### Media Control Key Codes
-KEY_PLAY - play media
-KEY_PAUSE - pause media
-KEY_STOP - stop media
-KEY_REC - record media (if supported by eg a plugged in hard drive
-KEY_REWIND - rewind media
-KEY_FF - fast forward media
+* KEY_PLAY - play media
+* KEY_PAUSE - pause media
+* KEY_STOP - stop media
+* KEY_REC - record media (if supported by eg a plugged in hard drive
+* KEY_REWIND - rewind media
+* KEY_FF - fast forward media
 
 
 ## Sites Listing Key Codes
