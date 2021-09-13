@@ -34,7 +34,9 @@ Turning off the TV can happen via the remote control command over the LAN. The m
 
 ## Key Codes
 
-### SOURCE Key Code
+### TV SOURCE Key Codes
+The Samsung physical remote control cycles through multiple inputs when the SOURCE button is pressed. To do the same in the Apple Home app, you need tow SOURCE inputs, so that you can select one and then the other. Name them something like Source and Source Next.
+
 Tested and working on my D5000 TV (and likely other D-series)
 * KEY_SOURCE - each press selects the next **SOURCE**
 * KEY_HDMI - each press selects the next **HDMI** input
@@ -44,9 +46,34 @@ Tested and working on my D5000 TV (and likely other D-series)
 
 Unfortunately, I do not know the SOURCE key code for the Home Theater SOURCE button. If anyone knows it, please let me know.
 
-To cycle through multiple inputs when SOURCE is selected in the same manner as the TV remote control does, configure two inputs as SOURCE so you can switch between them to send the key code. Name them something like Source and Source Next.
+### Volume Control Key Codes
+Tested and working on my D5000 TV and my HT-D6500 Home Theater:
+* KEY_VOLUP - each press raises the volume by one step
+* KEY_VOLDOWN - each press lowers the volume by one step
+* KEY_MUTE - each press toggles the mute state on. If muted, sending KEY_VOLUP or KEY_VOLDOWN will unmute.
 
-### Sites Listing Key Codes
+### Menu and Navigation Control Key Codes
+Tested and working on my D5000 TV and my HT-D6500 Home Theater:
+KEY_MENU - show the menu
+KEY_LEFT, KEY_RIGHT, KEY_UP, KEY_DOWN - the navigation arrow buttons
+KEY_ENTER - select a current item
+KEY_TOOLS - show the tools popup screen
+KEY_INFO - show the info popup screen
+KEY_EXIT - exit out of a current screen
+KEY_RETURN - return from a current screen
+
+Note that the HT doesn't let you use the EXIT key to exit from a menu, you have to select an input to close the menu.
+
+### Media Control Key Codes
+KEY_PLAY - play media
+KEY_PAUSE - pause media
+KEY_STOP - stop media
+KEY_REC - record media (if supported by eg a plugged in hard drive
+KEY_REWIND - rewind media
+KEY_FF - fast forward media
+
+
+## Sites Listing Key Codes
 SamyGo, an old but good site for Samsung key codes:
 https://wiki.samygo.tv/index.php?title=Key_codes
 
