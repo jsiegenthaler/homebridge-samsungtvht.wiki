@@ -33,22 +33,25 @@ Turning off the TV can happen via the remote control command over the LAN. The m
 
 
 ## Key Codes
+Sometimes the name of the key code does not match the function. Some experimentation is needed to find the key code that works for your TV model. If you find any codes where the key code name and the function differ, please let me know and I will document them here.
 
 ### TV SOURCE Key Codes
-The Samsung physical remote control cycles through multiple inputs when the SOURCE button is pressed. To do the same in the Apple Home app, you need tow SOURCE inputs, so that you can select one and then the other. Name them something like Source and Source Next.
+Confirmed working on my D-series D5000 TV and on an ES-series ES8090.
 
-Sometimes (often?) the name of the key code does not match the function. Some experimentation is needed.
-
-Tested and working on my D5000 TV (and likely other D-series)
+Cycle through inputs with each press (less useful):
 * KEY_SOURCE - each press selects the next **SOURCE**
 * KEY_HDMI - each press selects the next **HDMI** input
-* KEY_AV1 - selects the **Ext.** input (and not AV, as indicated by the key code)
+
+NOTE: Each press of the SOURCE button (sending of KEY_SOURCE) cycles to the next input source. To do the same in the Apple Home app, you need two SOURCE inputs, so that you can select one and then the other. Name them something like Source and Source Next.
+
+Direct selection of inputs (more useful):
+* KEY_TV - selects the **TV** input (the TV tuner as used for analog or digital TV)
 * KEY_EXT20 - selects the **HDMI1/AVI** input (and not EXT20, as indicated by the key code)
 * KEY_AUTO_ARC_PIP_WIDE - selects the **HDMI2** input (and not AUTO_ARC_PIP_WIDE, as indicated by the key code)
 * KEY_AUTO_ARC_PIP_RIGHT_BOTTOM - selects the **HDMI3** input (and not AUTO_ARC_PIP_RIGHT_BOTTOM, as indicated by the key code)
 * KEY_AUTO_ARC_AUTOCOLOR_FAIL - selects the **HDMI4** input (and not AUTO_ARC_AUTOCOLOR_FAIL, as indicated by the key code)
+* KEY_AV1 - selects the **Ext.** input (and not AV, as indicated by the key code)
 * KEY_PCMODE - selects the **PC** input
-* KEY_TV - selects the **TV** input (the TV tuner as used for analog or digital TV)
 
 Unfortunately, I do not know the SOURCE key code for the Home Theater SOURCE button. If anyone knows it, please let me know.
 
