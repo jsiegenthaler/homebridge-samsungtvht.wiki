@@ -38,13 +38,22 @@ Sometimes the name of the key code does not match the function. Some experimenta
 ### TV SOURCE Key Codes
 Confirmed working on my D-series D5000 TV and on an ES-series ES8090.
 
-Cycle through inputs with each press (less useful):
+#### Cycle through Sources
+Cycle through inputs with each press:
 * KEY_SOURCE - each press selects the next **SOURCE**
 * KEY_HDMI - each press selects the next **HDMI** input
 
 NOTE: Each press of the SOURCE button (sending of KEY_SOURCE) cycles to the next input source. To do the same in the Apple Home app, you need two SOURCE inputs, so that you can select one and then the other. Name them something like Source and Source Next.
 
-Direct selection of inputs (more useful):
+#### Navigation of Source Menu
+Alternative configuration of inputs to allow navigation and selection of any source:
+* KEY_SOURCE - name the input "Source"
+* KEY_UP - name the input "Up"
+* KEY_DOWN - name the input "Down"
+* KEY_ENTER - name the input  "Enter"
+
+#### Direct Source Selection
+Direct selection of inputs means that the desired input is selected directly from the input list with a single tap:
 * KEY_TV - selects the **TV** input (the TV tuner as used for analog or digital TV)
 * KEY_EXT20 - selects the **HDMI1/AVI** input (and not EXT20, as indicated by the key code)
 * KEY_AUTO_ARC_PIP_WIDE - selects the **HDMI2** input (and not AUTO_ARC_PIP_WIDE, as indicated by the key code)
