@@ -84,8 +84,8 @@ Key layout taken from a AA59-00465A remote control as supplied with a UED5000 TV
 | EXIT | KEY_EXIT |  |
 | Up Arrow | KEY_UP |  |
 | Down Arrow | KEY_DOWN |  |
-| Left Arrow | KEY_RIGHT |  |
-| Right Arrow | KEY_EXIT |  |
+| Left Arrow | KEY_LEFT |  |
+| Right Arrow | KEY_RIGHT |  |
 | Select | KEY_ENTER |  |
 | A,B,C,D | KEY_RED, KEY_GREEN, KEY_YELLOW, KEY_CYAN |  |
 | P.MODE | ? |  |
@@ -137,8 +137,8 @@ Key layout taken from a AH59-02342A remote control as supplied with a HT-D5500 H
 | EXIT | KEY_EXIT |  |
 | Up Arrow | KEY_UP |  |
 | Down Arrow | KEY_DOWN |  |
-| Left Arrow | KEY_RIGHT |  |
-| Right Arrow | KEY_EXIT |  |
+| Left Arrow | KEY_LEFT |  |
+| Right Arrow | KEY_RIGHT |  |
 | Select | KEY_ENTER |  |
 | A,B,C,D | KEY_RED, KEY_GREEN, KEY_YELLOW, KEY_CYAN |  |
 | SMART HUB | KEY_RSS |  |
