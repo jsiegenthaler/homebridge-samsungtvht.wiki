@@ -59,7 +59,7 @@ Note that the HT doesn't let you use the EXIT key to exit from a menu, you have 
 
 ## Full Remote Control Key Code List for D-Series
 
-Taken from a AA59-00465A remote control as supplied with a UED5000 TV
+Key layout taken from a AA59-00465A remote control as supplied with a UED5000 TV
 
 | Remote Key | Key Code | Notes |
 | ------- | ----------- | ------- |
