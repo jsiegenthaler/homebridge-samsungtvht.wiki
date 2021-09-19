@@ -1,7 +1,7 @@
 Known Siri commands that work with a **TV** or **Audio Receiver** accessory are:
 
 You can control the accessory by using the name:
-* "Hey Siri, turn on AccessoryName": turns on the TV/Audio Receiver box
+* "Hey Siri, turn on AccessoryName": turns on the TV/Audio Receiver
 * "Hey Siri, turn off AccessoryName": turns off the TV/Audio Receiver
 * "Hey Siri, start AccessoryName": turns on the TV/Audio Receiver
 * "Hey Siri, stop AccessoryName": turns off the TV/Audio Receiver
