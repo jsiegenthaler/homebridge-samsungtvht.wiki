@@ -5,6 +5,9 @@ _(work in progress)_
 # [FAQ](FAQ)
 Frequently asked questions. And their answers, of course.
 
+# TV and HT Model Numbers
+How to decode your Samsung TV or HT model number
+
 # [Power Control](Power-Control) 
 How to turn and off on your Samsung TV or HT using this plugin
 
