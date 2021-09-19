@@ -30,7 +30,7 @@ You can only control the items accessible through the Home app tile. Unfortunate
 * **Active**: Power state, On or Off. See https://developers.homebridge.io/#/characteristic/Active
 * **Active Identifier**: The selected input, 0 is the first in the list, 1 the next, and so on. See https://developers.homebridge.io/#/characteristic/ActiveIdentifier
 
-Note that you can send any key code from the Input list, so feel free to be creative and configure key codes such as KEY_MUTE, KEY_VOLUP, KEY_VOLDOWN as inputs. Then they can be controlled!
+Note that you can send any key code from the Input list, so feel free to be creative and configure key codes such as KEY_MUTE, KEY_VOLUP, KEY_VOLDOWN as inputs. Then they can be added to scenes and controlled by Siri. See the Wiki [Scenes](Scenes) page.
 
 ### Controlling via the iOS Remote-Control
 In the Shortcuts app, search for **Apple TV Remote** then select **Show Remote Control**. 
