@@ -1,3 +1,4 @@
+## Known Siri Commands
 Known Siri commands that work with a **TV** or **Audio Receiver** accessory are:
 
 You can control the accessory by using the name:
@@ -13,17 +14,17 @@ As you can see, the commands are limited to power on and off. Unfortunately, thi
 Hopefully Apple will improve Siri control in the future.
 If you find any more commands, let me know!
 
-## Workarounds
+## Workarounds for other Siri Commands
 Luckily, there are ways of overcoming Apple's Siri limitations for Television channel control. For the methods shown below, you must create a shortcut or a scene for each channel. Depending on how many channels you watch, this may be a few or it may be a lot.
 
-### Shortcuts
+### Siri Control via Shortcuts
 1. Use the Shortcuts app and create a shortcut for the desired channel (switching the TV or Audio Receiver on and setting the channel accordingly). You can of course add anything else to the shortcut: turn down lights, turn on stereo, close the blinds, etc. 
 2. Name the shortcut with the desired channel name 
 3. Then you can say "Hey Siri channelName" and Siri will execute the shortcut with that name.
 
 You could also create a shortcut which brings up a menu and allows you to select a channel by voice command. Then you just have one shortcut to maintain.
 
-### Scenes
+### Siri Control via Scenes
 1. Create a scene containing the configuration of the set-top box (power and channel) and any other items (stereo, lights, blinds). 
 2. Name the scene with the desired name
 3. Then you can say "Hey Siri turn on sceneName" and Siri will turn on the respective scene.
