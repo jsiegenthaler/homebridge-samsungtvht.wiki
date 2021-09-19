@@ -104,23 +104,33 @@ Key layout taken from a AA59-00465A remote control as supplied with a UED5000 TV
 
 ## Full Remote Control Key Code List for D-Series HT
 
-Key layout taken from a AH59-00xxxA remote control as supplied with a HT-D5500 Home Theater
+Key layout taken from a AH59-02342A remote control as supplied with a HT-D5500 Home Theater
 
 | Remote Key | Key Code | Notes |
 | ------- | ----------- | ------- |
-| POWER | BD_KEY_POWEROFF | Power on only via HDMI-CEC or IR |
+| POWER | BD_KEY_POWER| Power on only via HDMI-CEC or IR |
 | SOURCE | ? |  |
-| HDMI | ? |  |
+| BD | ? | Only used to select device for remote button presses |
+| TV | ? | Only used to select device for remote button presses |
+| Eject | KEY_OPEN |  |
+| SLEEP | KEY_SLEEP |  |
 | 1...0 | KEY_1...KEY_0 |  |
+| Rewind | KEY_REWIND |  |
+| Fast Fwd | KEY_FF |  |
+| Record | KEY_REC |  |
+| Stop | KEY_STOP |  |
+| Play | KEY_PLAY |  |
+| Pause | KEY_PAUSE |  |
 | Volume Up | KEY_VOLUP |  |
 | Volume Down | KEY_VOLDOWN |  |
 | MUTE | KEY_MUTE |  |
+| SFE MODE | ? |  |
 | Channel Up | KEY_CHUP |  |
 | Channel Down | KEY_CHDOWN |  |
+| DISC MENU | KEY_DISC_MENU |  |
 | MENU | KEY_MENU |  |
-| MENU | KEY_MENU |  |
-
-| GUIDE | KEY_GUIDE |  |
+| Subtitles | KEY_SUB_TITLE |  |
+| TITLE MENU | ? |  |
 | TOOLS | KEY_TOOLS |  |
 | INFO | KEY_INFO |  |
 | RETURN | KEY_RETURN |  |
@@ -131,15 +141,15 @@ Key layout taken from a AH59-00xxxA remote control as supplied with a HT-D5500 H
 | Right Arrow | KEY_EXIT |  |
 | Select | KEY_ENTER |  |
 | A,B,C,D | KEY_RED, KEY_GREEN, KEY_YELLOW, KEY_CYAN |  |
-| Rewind | KEY_REWIND |  |
-| Pause | KEY_PAUSE |  |
-| Fast Fwd | KEY_FF |  |
-| Record | KEY_REC |  |
-| Play | KEY_PLAY |  |
-| Stop | KEY_STOP |  |
-| Eject| KEY_OPEN |  |
 | SMART HUB | KEY_RSS |  |
-| Subtitles | KEY_SUB_TITLE |  |
+| SEARCH | KEY_RSS |  |
+| S/W LEVEL | ? |  |
+| 2D 3D | ? |  |
+| 3D SOUND | ? |  |
+| Dolby PLII | ? |  |
+| DSP | ? |  |
+| vTuner | ? |  |
+
 
 
 
