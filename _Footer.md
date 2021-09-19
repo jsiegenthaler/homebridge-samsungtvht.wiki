@@ -1,1 +1,1 @@
-[Home](Home) | [FAQ](FAQ) | [Power Control](Power-Control) [Key Codes](Key-Codes) | [Siri](Siri) | [Shortcuts](Shortcuts)
+[Home](Home) | [FAQ](FAQ) | [Power Control](Power-Control) | [Key Codes](Key-Codes) | [Siri](Siri) | [Shortcuts](Shortcuts)
