@@ -115,6 +115,8 @@ Key layout taken from a AH59-02342A remote control as supplied with a HT-D5500 H
 | Eject | KEY_OPEN |  |
 | SLEEP | KEY_SLEEP |  |
 | 1...0 | KEY_1...KEY_0 |  |
+| FULL SCREEN | KEY_CALLER_ID |  |
+| REPEAT | ? |  |
 | Rewind | KEY_REWIND |  |
 | Fast Fwd | KEY_FF |  |
 | Record | KEY_REC |  |
@@ -149,6 +151,9 @@ Key layout taken from a AH59-02342A remote control as supplied with a HT-D5500 H
 | Dolby PLII | ? |  |
 | DSP | ? |  |
 | vTuner | ? |  |
+| ---- | ---- | ---- |
+| (none) | KEY_SUB_TITLE | Shows the sub-title controls |
+
 
 
 
