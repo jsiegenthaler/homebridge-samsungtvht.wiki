@@ -5,7 +5,7 @@ _(work in progress)_
 # [FAQ](FAQ)
 Frequently asked questions. And their answers, of course.
 
-# TV and HT Model Numbers
+# [Model Numbers](Model-Numbers)
 How to decode your Samsung TV or HT model number
 
 # [Power Control](Power-Control) 
