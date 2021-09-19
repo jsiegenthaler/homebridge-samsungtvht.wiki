@@ -8,7 +8,7 @@ Frequently asked questions. And their answers, of course.
 # [KeyCodes](KeyCodes)
 This section of the Wiki provides a reference to known TV and HT key codes
 
-# [Key Codes](Key Codes)
+# [Key Codes](Key-Codes)
 This section of the Wiki provides a reference for all known set-top box mqtt key events
 
 
