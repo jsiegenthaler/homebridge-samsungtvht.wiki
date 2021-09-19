@@ -5,6 +5,9 @@ _(work in progress)_
 # [FAQ](FAQ)
 Frequently asked questions. And their answers, of course.
 
+# [Power Control](Power-Control) 
+How to turn and off on your Samsung TV or HT using this plugin
+
 # [Key Codes](Key-Codes)
 This section of the Wiki provides a reference to known TV and HT key codes
 
