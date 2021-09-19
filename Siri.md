@@ -30,5 +30,11 @@ You could also create a shortcut which brings up a menu and allows you to select
 
 You may find that Scenes may provide you with more natural language control than a shortcut.
 
+### Scene Examples for enhanced Siri TV Control
+* **Hey Siri TV Mute"": Create an input called **TV Mute** which sends the key code KEY_MUTE. Create a Scene called **TV Mute**, Configure the TV in the scene to be On, and set to the input Mute.
+
+* **Hey Siri TV Volume Up"": Create an input called **Volume Up** which sends the key code KEY_VOLUP. Create a Scene called **TV Volume Up**, Configure the TV in the scene to be On, and set to the input Volume Up. of course, you can do the same for Volume Down
+
+
 
 
