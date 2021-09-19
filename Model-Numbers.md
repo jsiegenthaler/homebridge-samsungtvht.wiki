@@ -1,4 +1,3 @@
-# Under Construction 
 Your Samsung TV or HT model number provides a lot of information about the TV or HT. the HT model numbers are less expressive than the TV model numbers, so this page focusses on the TV model numbers.
 
 This page uses the author's Samsung TV as an example. 
