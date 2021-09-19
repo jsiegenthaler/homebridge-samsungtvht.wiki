@@ -2,6 +2,15 @@ The remote control sends key codes to the TV or HT. This Wiki page documents the
 
 Sometimes the name of the key code does not match the function. Some experimentation is needed to find the key code that works for your TV or HT model. If you find any codes where the key code name and the function differ, please let me know and I will document them here.
 
+## Multi Key Sequences (Macros)
+The plugin can send multiple key codes in sequence, simply separate the key codes with spaces. A wait(ms) can be used to adapt the wait time between key codes.
+
+Examples:
+* "KEY_TV wait(200) KEY_1 wait(100) KEY_2 wait(100) KEY_ENTER" - Send TV 1 2 ENTER to select TV channel 12
+* "KEY_TOOLS wait(100) KEY_DOWN wait(100) KEY_DOWN wait(100) KEY_LEFT wait(100) KEY_ENTER" - Send TOOLS DOWN DOWN LEFT ENTER to select energy saving picture off
+
+
+
 ## TV SOURCE Key Codes
 Confirmed working on my D-series D5000 TV and on an ES-series ES8090.
 
@@ -67,7 +76,7 @@ Key layout taken from a AA59-00465A remote control as supplied with a UED5000 TV
 | SOURCE | KEY_SOURCE |  |
 | HDMI | KEY_HDMI |  |
 | 1...0 | KEY_1...KEY_0 |  |
-| TTX/MIX | ? |  |
+| TTX/MIX | KEY_TTX_MIX |  |
 | PRE-CH | KEY_PRECH |  |
 | Volume Up | KEY_VOLUP |  |
 | Volume Down | KEY_VOLDOWN |  |
@@ -75,7 +84,7 @@ Key layout taken from a AA59-00465A remote control as supplied with a UED5000 TV
 | Channel Up | KEY_CHUP |  |
 | Channel Down | KEY_CHDOWN |  |
 | CH LIST | KEY_CH_LIST |  |
-| CONTENT | ? |  |
+| CONTENT | KEY_CONTENTS |  |
 | MENU | KEY_MENU |  |
 | GUIDE | KEY_GUIDE |  |
 | TOOLS | KEY_TOOLS |  |
@@ -89,10 +98,10 @@ Key layout taken from a AA59-00465A remote control as supplied with a UED5000 TV
 | Select | KEY_ENTER |  |
 | A,B,C,D | KEY_RED, KEY_GREEN, KEY_YELLOW, KEY_CYAN |  |
 | P.MODE | KEY_PMODE |  |
-| SRS | ? |  |
+| SRS | KEY_SRS |  |
 | DUAL-II | ? |  |
 | E-MANUAL | ? |  |
-| P-SIZE | ? |  |
+| P-SIZE | KEY_PICTURE_SIZE |  |
 | AD/SUBT. | ? |  |
 | Rewind | KEY_REWIND |  |
 | Pause | KEY_PAUSE |  |
@@ -100,6 +109,18 @@ Key layout taken from a AA59-00465A remote control as supplied with a UED5000 TV
 | Record | KEY_REC |  |
 | Play | KEY_PLAY |  |
 | Stop | KEY_STOP |  |
+
+## Extra Key Codes for the D-series TVs
+
+| Key Code | Notes |
+| KEY_ESAVING | Energy Saving mode |
+| KEY_TV | Selects the TV source directly |
+| KEY_EXT20 | Selects the HDMI1/AVI source directly |
+| KEY_AUTO_ARC_PIP_WIDE | Selects the HDMI2 source directly |
+| KEY_AUTO_ARC_PIP_RIGHT_BOTTOM | Selects the HDMI3 source directly |
+| KEY_AUTO_ARC_AUTOCOLOR_FAIL | Selects the **HDMI4 source directly |
+| KEY_AV1 | Selects the Ext. source directly |
+| KEY_PCMODE | Selects the PC source directly |
 
 
 ## Full Remote Control Key Code List for D-Series HT
@@ -126,7 +147,7 @@ Key layout taken from a AH59-02342A remote control as supplied with a HT-D5500 H
 | Volume Up | KEY_VOLUP |  |
 | Volume Down | KEY_VOLDOWN |  |
 | MUTE | KEY_MUTE |  |
-| SFE MODE | ? |  |
+| SFE MODE | KEY_INSTANT_REPLAY |  |
 | Channel Up | KEY_CHUP |  |
 | Channel Down | KEY_CHDOWN |  |
 | DISC MENU | KEY_DISC_MENU |  |
@@ -145,16 +166,18 @@ Key layout taken from a AH59-02342A remote control as supplied with a HT-D5500 H
 | A,B,C,D | KEY_RED, KEY_GREEN, KEY_YELLOW, KEY_CYAN |  |
 | SMART HUB | KEY_INTERACTIVE or KEY_RSS |  |
 | SEARCH | KEY_DTV_SIGNAL |  |
-| S/W LEVEL | ? |  |
+| S/W LEVEL | KEY_VCHIP |  |
 | 2D 3D | ? |  |
-| 3D SOUND | ? |  |
-| Dolby PLII | ? |  |
-| DSP | ? |  |
+| 3D SOUND | KEY_DOOR |  |
+| Dolby PLII | KEY_LIVE |  |
+| DSP | KEY_LINK |  |
 | vTuner | ? |  |
-| ---- | ---- | ---- |
-| (none) | KEY_SUB_TITLE | Shows the sub-title controls |
 
 
+## Extra Key Codes for the D-series HTs
+
+| Key Code | Notes |
+| KEY_SUB_TITLE | Shows the sub-title controls |
 
 
 
