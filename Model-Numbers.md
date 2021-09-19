@@ -1,13 +1,29 @@
 # Under Construction 
-Your Samsung TV or HT model number provides a lot of information about the TV or HT.
+Your Samsung TV or HT model number provides a lot of information about the TV or HT. the HT model numbers are less expressive than the TV model numbers, so this page focusses on the TV model numbers.
 
-This page uses the author's Samsung TV as an example. On the serial number sticker on the back of the TV we see the following data:
+This page uses the author's Samsung TV as an example. 
+### TV
+On the serial number sticker on the back of the TV:
 * Type No.: UE40D5000 (9 digit)
 * Model: UE40D5000PW (11 digit)
 * Model Code: UE40D5000PWXZG (14 digit)
 
+As you will see, this is a D-5xxx series TV.
+
+### HT
+On the serial number sticker on the back of the HT:
+* Model No.: HT-D5500
+* Model Code: HT-D5500/EN
+
+As can be seen, this is also a D-5xxx series, but it is a Home Theater, not a TV.
+
+
+
+
 
 # Type Number: first 9 characters
+The type number decoding below focusses on the TV type number.
+
 ## 1st Character: Product ID
 **U**E40D5000 - U: The 1st character of the model number of a Samsung TV released between 2008 and 2016 is the product ID for different TV types.
 * H = DLP screen
@@ -53,6 +69,7 @@ UE40D50**00** - 00: The 8th to 9th characters represents the design code of a TV
 00: Samsung uses ‘00‘ for TVs with a flat panel.
 
 # Model and Model Code: 10th and 11th characters
+The model and model code decoding below focusses on the TV model and model code.
 
 ## 10th Character: Unknown, likely Tuner Type
 UE40D5000*P*WXZG P: Unknown
@@ -61,6 +78,7 @@ UE40D5000*P*WXZG P: Unknown
 UE40D5000P*W*XZG W: Unknown
 
 # Model Code: 12th to 14th Characters
+The model code decoding below focusses on the TV model code.
 
 ## 12th Character: Panel Design
 UE40D5000PW*X*ZG X: The 12th character of the model number is the code for panel design type such as flat or curved.
