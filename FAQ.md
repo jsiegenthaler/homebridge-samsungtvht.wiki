@@ -1,5 +1,5 @@
-## What models of Samnsung TVs or HTs does this plugin support?
-Basically, any TV or HT that does not use the Tizen operating system. Tizen was introduced in 2015, so most TVs or HTs from before 2015 will work.
+## What models of Samsung TVs or HTs does this plugin support?
+Basically, any TV or HT that does **not** use the Tizen operating system. Tizen was introduced in 2015, so most TVs or HTs from before 2015 will work. See the Wiki [Model Number](Model-Number) page to understand your TV or HT model number.
 
 ## Where can I find key codes for my Samsung TV or HT?
 In the Wiki [Key Code](Key-Code) page.
