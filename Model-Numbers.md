@@ -10,7 +10,7 @@ Example: UE40D5000
 * L = LCD
 * K = OLED
 
-## 2nd Character: Manufacturing Country or Region
+## 2nd Character: Region
 U**E**40D5000 - E: The 2nd character represents the country or region for which the Samsung TV was manufactured.
 * A = Asia, Africa, Australia, Middle East countries.
 * E = Europe
