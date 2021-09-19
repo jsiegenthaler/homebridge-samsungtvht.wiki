@@ -57,7 +57,7 @@ Note that the HT doesn't let you use the EXIT key to exit from a menu, you have 
 * KEY_REWIND - rewind media
 * KEY_FF - fast forward media
 
-## Full Remote Control key Code List for D-Series
+## Full Remote Control Key Code List for D-Series
 
 Taken from a AA59-00465A remote control as supplied with a UED5000 TV
 
