@@ -1,3 +1,9 @@
+## What models of Samnsung TVs or HTs does this plugin support?
+Basically, any TV or HT that does not use the Tizen operating system. tizen was introduced in 2015, so most TVs or HTs from before 2015 will work.
+
+## Where can I find key codes for my Samsung TV or HT?
+In the Wiki [Key Code](Key-Code) page.
+
 ## Why can I not turn on my Samsung TV or HT using a key code?
 the Samsung TV and HT models made before 2015 turn off their Ethernet LAN port (or Wifi, if equipped) when the TV or HT is turned off.
 Most of the Samsung TVs that this plugin work with switch off their Ethernet port when turned off, so you cannot use a LAN-based remote control to turn them on. But there are other ways you can turn them on, see the Wiki [Power Control](Power-Control) page for details.
