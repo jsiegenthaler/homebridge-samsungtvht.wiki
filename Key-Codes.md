@@ -115,7 +115,7 @@ Key layout taken from a AH59-02342A remote control as supplied with a HT-D5500 H
 | Eject | KEY_OPEN |  |
 | SLEEP | KEY_SLEEP |  |
 | 1...0 | KEY_1...KEY_0 |  |
-| FULL SCREEN | KEY_CALLER_ID |  |
+| FULL SCREEN | BD_KEY_FULLSCREEN or KEY_CALLER_ID |  |
 | REPEAT | ? |  |
 | Rewind | KEY_REWIND |  |
 | Fast Fwd | KEY_FF |  |
@@ -143,7 +143,7 @@ Key layout taken from a AH59-02342A remote control as supplied with a HT-D5500 H
 | Right Arrow | KEY_RIGHT |  |
 | Select | KEY_ENTER |  |
 | A,B,C,D | KEY_RED, KEY_GREEN, KEY_YELLOW, KEY_CYAN |  |
-| SMART HUB | KEY_RSS |  |
+| SMART HUB | KEY_INTERACTIVE or KEY_RSS |  |
 | SEARCH | KEY_DTV_SIGNAL |  |
 | S/W LEVEL | ? |  |
 | 2D 3D | ? |  |
