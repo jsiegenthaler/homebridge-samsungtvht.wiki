@@ -142,7 +142,7 @@ Key layout taken from a AH59-02342A remote control as supplied with a HT-D5500 H
 | Select | KEY_ENTER |  |
 | A,B,C,D | KEY_RED, KEY_GREEN, KEY_YELLOW, KEY_CYAN |  |
 | SMART HUB | KEY_RSS |  |
-| SEARCH | KEY_RSS |  |
+| SEARCH | KEY_DTV_SIGNAL |  |
 | S/W LEVEL | ? |  |
 | 2D 3D | ? |  |
 | 3D SOUND | ? |  |
