@@ -1,6 +1,6 @@
 The set-top box state can be read and controlled in the iOS Shortcuts app as follows:
 
-## Get: Reading the Current State of the TV or HT
+## Reading the Current State of the TV or HT (GET)
 Currently, the plugin can only read the power status of the TV or HT. I have however documented all possible shortcut characteristics here for possible future use.
 
 In the Shortcuts app, search for **Get the state of HomeName** then select **Get AccessoryName Characteristic**, where Characteristic is one of the following characteristics:
@@ -21,7 +21,7 @@ In the Shortcuts app, search for **Get the state of HomeName** then select **Get
 * **Target Media State**: The accessory target media state, follows current media state. See https://developers.homebridge.io/#/characteristic/TargetMediaState
 
 
-## Set: Controlling the TV or HT
+## Controlling the TV or HT (SET)
 
 ### Controlling via the Accessory
 In the Shortcuts app, search for **Control HomeName** then select **Set AccessoryName**
