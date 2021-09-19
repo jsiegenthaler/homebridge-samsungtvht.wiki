@@ -68,13 +68,13 @@ Key layout taken from a AA59-00465A remote control as supplied with a UED5000 TV
 | HDMI | KEY_HDMI |  |
 | 1...0 | KEY_1...KEY_0 |  |
 | TTX/MIX | ? |  |
-| PRE-CH | ? |  |
+| PRE-CH | KEY_PRECH |  |
 | Volume Up | KEY_VOLUP |  |
 | Volume Down | KEY_VOLDOWN |  |
 | MUTE | KEY_MUTE |  |
 | Channel Up | KEY_CHUP |  |
 | Channel Down | KEY_CHDOWN |  |
-| CH LIST | ? |  |
+| CH LIST | KEY_CH_LIST |  |
 | CONTENT | ? |  |
 | MENU | KEY_MENU |  |
 | GUIDE | KEY_GUIDE |  |
@@ -88,7 +88,7 @@ Key layout taken from a AA59-00465A remote control as supplied with a UED5000 TV
 | Right Arrow | KEY_RIGHT |  |
 | Select | KEY_ENTER |  |
 | A,B,C,D | KEY_RED, KEY_GREEN, KEY_YELLOW, KEY_CYAN |  |
-| P.MODE | ? |  |
+| P.MODE | KEY_PMODE |  |
 | SRS | ? |  |
 | DUAL-II | ? |  |
 | E-MANUAL | ? |  |
