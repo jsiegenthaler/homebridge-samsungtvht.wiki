@@ -20,6 +20,7 @@ In the Shortcuts app, search for **Get the state of HomeName** then select **Get
 * **Current Media State**: The accessory current media state, either 0 (PLAY), 1 (PAUSE), 2 (STOP) or 4 (LOADING). See. https://developers.homebridge.io/#/characteristic/CurrentMediaState
 * **Target Media State**: The accessory target media state, follows current media state. See https://developers.homebridge.io/#/characteristic/TargetMediaState
 
+
 ## Set: Controlling the TV or HT
 
 ### Controlling via the Accessory
