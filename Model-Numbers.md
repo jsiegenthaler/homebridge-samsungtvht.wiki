@@ -6,6 +6,7 @@ This page uses the author's Samsung TV as an example. On the serial number stick
 * Model: UE40D5000PW (11 digit)
 * Model Code: UE40D5000PWXZG (14 digit)
 
+
 # Type Number: first 9 characters
 ## 1st Character: Product ID
 **U**E40D5000 - U: The 1st character of the model number of a Samsung TV released between 2008 and 2016 is the product ID for different TV types.
@@ -35,20 +36,25 @@ UE40**D**5000 - D: The 5th character of the model number represents the manufact
 * H = 2014
 * J = 2015
 * K = 2016
+* M = 2017
+* N = 2018
+* R = 2019
+* T = 2020
+
 
 ## 6th Character: Series Number
 UE40D**5**000 - 5: The 6th character in the model number represents the Series Number of a Samsung TV.
 
-## 7th Character: Sub-Series Number
-UE40D5**0**00 - 0: The 7th character in the model number represents the sub-series Number of a Samsung TV. Many series such as the 5000 have sub-series: 5100, 5200, etc.
+## 7th Character: Series Model
+UE40D5**0**00 - 0: The 7th character in the model number represents the Series Model of a Samsung TV with the series. Many series such as the 5xxx have different models: 5000, 5100, 5300, etc.
 
-## 8th to 9th Characters: Model Code (within a series)
-UE40D50**00** - 00: The 8th to 9th characters represents the model code of a TV series from Samsung
+## 8th to 9th Characters: Design Code
+UE40D50**00** - 00: The 8th to 9th characters represents the design code of a TV series from Samsung
 00: Samsung uses ‘00‘ for TVs with a flat panel.
 
-# Model: 10th and 11th characters
+# Model and Model Code: 10th and 11th characters
 
-## 10th Character: Unknown
+## 10th Character: Unknown, likely Tuner Type
 UE40D5000*P*WXZG P: Unknown
 
 ## 11th Character: Unknown
@@ -73,3 +79,7 @@ UE40D5000PWX*ZG* ZG: The last 2 characters stand for the manufacturing country o
 * ZC = Canada
 * ZG = Germany / Slovakia
 * ZT = Europe
+
+## Other Samsung Model Number Decodes
+You can find other Samsung model number decoders on the web, such as:
+https://technastic.com/samsung-tv-model-number-find-decode/
