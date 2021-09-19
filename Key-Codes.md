@@ -113,12 +113,13 @@ Key layout taken from a AA59-00465A remote control as supplied with a UED5000 TV
 ## Extra Key Codes for the D-series TVs
 
 | Key Code | Notes |
+| ------- | ----------- |
 | KEY_ESAVING | Energy Saving mode |
 | KEY_TV | Selects the TV source directly |
 | KEY_EXT20 | Selects the HDMI1/AVI source directly |
 | KEY_AUTO_ARC_PIP_WIDE | Selects the HDMI2 source directly |
 | KEY_AUTO_ARC_PIP_RIGHT_BOTTOM | Selects the HDMI3 source directly |
-| KEY_AUTO_ARC_AUTOCOLOR_FAIL | Selects the **HDMI4 source directly |
+| KEY_AUTO_ARC_AUTOCOLOR_FAIL | Selects the HDMI4 source directly |
 | KEY_AV1 | Selects the Ext. source directly |
 | KEY_PCMODE | Selects the PC source directly |
 
@@ -177,6 +178,7 @@ Key layout taken from a AH59-02342A remote control as supplied with a HT-D5500 H
 ## Extra Key Codes for the D-series HTs
 
 | Key Code | Notes |
+| ------- | ----------- |
 | KEY_SUB_TITLE | Shows the sub-title controls |
 
 
