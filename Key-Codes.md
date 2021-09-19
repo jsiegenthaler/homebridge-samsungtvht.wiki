@@ -57,6 +57,54 @@ Note that the HT doesn't let you use the EXIT key to exit from a menu, you have 
 * KEY_REWIND - rewind media
 * KEY_FF - fast forward media
 
+## Full Remote Control key Code List for D-Series
+
+Taken from a AA59-00465A remote control as supplied with a UED5000 TV
+
+| Remote Key | Key Code | Notes |
+| ------- | ----------- | ------- |
+| POWER | KEY_POWEROFF | Power on only via HDMI-CEC or IR |
+| SOURCE | KEY_SOURCE |  |
+| HDMI | KEY_HDMI |  |
+| 1...0 | KEY_1...KEY_0 |  |
+| TTX/MIX | ? |  |
+| PRE-CH | ? |  |
+| Volume Up | KEY_VOLUP |  |
+| Volume Down | KEY_VOLDOWN |  |
+| MUTE | KEY_MUTE |  |
+| Channel Up | KEY_CHUP |  |
+| Channel Down | KEY_CHDOWN |  |
+| CH LIST | ? |  |
+| CONTENT | ? |  |
+| MENU | KEY_MENU |  |
+| GUIDE | KEY_GUIDE |  |
+| TOOLS | KEY_TOOLS |  |
+| INFO | KEY_INFO |  |
+| RETURN | KEY_RETURN |  |
+| EXIT | KEY_EXIT |  |
+| Up Arrow | KEY_UP |  |
+| Down Arrow | KEY_DOWN |  |
+| Left Arrow | KEY_RIGHT |  |
+| Right Arrow | KEY_EXIT |  |
+| Select | KEY_ENTER |  |
+| A,B,C,D | KEY_RED, KEY_GREEN, KEY_YELLOW, KEY_CYAN |  |
+| P.MODE | ? |  |
+| SRS | ? |  |
+| DUAL-II | ? |  |
+| E-MANUAL | ? |  |
+| P-SIZE | ? |  |
+| AD/SUBT. | ? |  |
+| Rewind | KEY_REWIND |  |
+| Pause | KEY_PAUSE |  |
+| Fast Fwd | KEY_FF |  |
+| Record | KEY_REC |  |
+| Play | KEY_PLAY |  |
+| Stop | KEY_STOP |  |
+
+
+
+
+
 
 ## Sites Listing Key Codes
 SamyGo, an old but good site for Samsung key codes:
