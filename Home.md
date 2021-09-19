@@ -1,4 +1,4 @@
-Welcome to the homebridge-samsuntvht wiki!
+Welcome to the homebridge-samsungtvht wiki!
 
 _(work in progress)_
 
