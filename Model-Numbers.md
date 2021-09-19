@@ -1,7 +1,12 @@
+# Under Construction 
 Your Samsung TV or HT model number provides a lot of information about the TV or HT.
 
-Example: UE40D5000
+This page uses the author's Samsung TV as an example. On the serial number sticker on the back of the TV we see the following data:
+* Type No.: UE40D5000 (9 digit)
+* Model: UE40D5000PW (11 digit)
+* Model Code: UE40D5000PWXZG (14 digit)
 
+# Type Number: first 9 characters
 ## 1st Character: Product ID
 **U**E40D5000 - U: The 1st character of the model number of a Samsung TV released between 2008 and 2016 is the product ID for different TV types.
 * H = DLP screen
@@ -31,24 +36,40 @@ UE40**D**5000 - D: The 5th character of the model number represents the manufact
 * J = 2015
 * K = 2016
 
-## 6th Character: Screen Type
-UE40**D**5000 - U: The 6th character describes what type of screen (resolution) your TV has.
-* H = Full HD
-* U = UHD
-* S = SUHD
+## 6th Character: Series Number
+UE40D**5**000 - 5: The 6th character in the model number represents the Series Number of a Samsung TV.
 
-## 7th Character: Series Number
-6: The 7th character in the model number stands for the Series Number of a Samsung TV.
+## 7th Character: Sub-Series Number
+UE40D5**0**00 - 0: The 7th character in the model number represents the sub-series Number of a Samsung TV. Many series such as the 5000 have sub-series: 5100, 5200, etc.
 
-## 8th Character: Model Code (within a series)
-3: The 8th character represents the numbering for the model code of a TV series from Samsung
+## 8th to 9th Characters: Model Code (within a series)
+UE40D50**00** - 00: The 8th to 9th characters represents the model code of a TV series from Samsung
 00: Samsung uses ‘00‘ for TVs with a flat panel.
 
-## 8th Character: Model Code (within a series)
-F: The 11th and the last character tells about the tuner type used in your Samsung TV. You must have heard about TV tuner cards. Like all modern TVs, your Samsung TV has an inbuilt TV tuner. Depending on the geo-location where the TV is meant to be used, manufacturers use specific TV tuners. For instance, if you are from the USA or Canada, your TV may have an ATSC (Advanced Television Systems Committee) standards or QAM (Quadrature amplitude modulation) tuner. In the same way, European TVs have a  DVB (Digital Video Broadcasting) tuner.
-* F = ATSC / QAM (USA, Canada)
-* G = ISDB-T (Latin America)
-* K = DVB-S2, DVB-S2X (Asia)
-* T = DVB-S2, DVB-S2X (Europe)
-* U = DVB, DVB-C (Europe)
-* W = Australia
+# Model: 10th and 11th characters
+
+## 10th Character: Unknown
+UE40D5000*P*WXZG P: Unknown
+
+## 11th Character: Unknown
+UE40D5000P*W*XZG W: Unknown
+
+# Model Code: 12th to 14th Characters
+
+## 12th Character: Panel Design
+UE40D5000PW*X*ZG X: The 12th character of the model number is the code for panel design type such as flat or curved.
+* L = Curved screen
+* X = Flat screen
+
+## 13th to 14th Characters: Manufacturing Country
+UE40D5000PWX*ZG* ZG: The last 2 characters stand for the manufacturing country of a Samsung TV.
+* RU = Russia
+* UA = Ukraine
+* XL = India
+* XM = Malaysia
+* XU = UK
+* XY = Australia
+* ZA = USA
+* ZC = Canada
+* ZG = Germany / Slovakia
+* ZT = Europe
