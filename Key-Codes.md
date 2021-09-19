@@ -2,24 +2,24 @@ The remote control sends key codes to the TV or HT. This Wiki page documents the
 
 Sometimes the name of the key code does not match the function. Some experimentation is needed to find the key code that works for your TV or HT model. If you find any codes where the key code name and the function differ, please let me know and I will document them here.
 
-### TV SOURCE Key Codes
+## TV SOURCE Key Codes
 Confirmed working on my D-series D5000 TV and on an ES-series ES8090.
 
-#### Cycle through Sources
+### Cycle through Sources
 Cycle through inputs with each press:
 * KEY_SOURCE - each press selects the next **SOURCE**
 * KEY_HDMI - each press selects the next **HDMI** input
 
 NOTE: Each press of the SOURCE button (sending of KEY_SOURCE) cycles to the next input source. To do the same in the Apple Home app, you need two SOURCE inputs, so that you can select one and then the other. Name them something like Source and Source Next.
 
-#### Navigation of Source Menu
+### Navigation of Source Menu
 Alternative configuration of inputs to allow navigation and selection of any source:
 * KEY_SOURCE - name the input "Source"
 * KEY_UP - name the input "Up"
 * KEY_DOWN - name the input "Down"
 * KEY_ENTER - name the input  "Enter"
 
-#### Direct Source Selection
+### Direct Source Selection
 Direct selection of inputs means that the desired input is selected directly from the input list with a single tap:
 * KEY_TV - selects the **TV** input (the TV tuner as used for analog or digital TV)
 * KEY_EXT20 - selects the **HDMI1/AVI** input (and not EXT20, as indicated by the key code)
@@ -31,13 +31,13 @@ Direct selection of inputs means that the desired input is selected directly fro
 
 Unfortunately, I do not know the SOURCE key code for the Home Theater SOURCE button. If anyone knows it, please let me know.
 
-### Volume Control Key Codes
+## Volume Control Key Codes
 Tested and working on my D5000 TV and my HT-D6500 Home Theater:
 * KEY_VOLUP - each press raises the volume by one step
 * KEY_VOLDOWN - each press lowers the volume by one step
 * KEY_MUTE - each press toggles the mute state on. If muted, sending KEY_VOLUP or KEY_VOLDOWN will unmute.
 
-### Menu and Navigation Control Key Codes
+## Menu and Navigation Control Key Codes
 Tested and working on my D5000 TV and my HT-D6500 Home Theater:
 * KEY_MENU - show the menu
 * KEY_LEFT, KEY_RIGHT, KEY_UP, KEY_DOWN - the navigation arrow buttons
@@ -49,7 +49,7 @@ Tested and working on my D5000 TV and my HT-D6500 Home Theater:
 
 Note that the HT doesn't let you use the EXIT key to exit from a menu, you have to select an input to close the menu.
 
-### Media Control Key Codes
+## Media Control Key Codes
 * KEY_PLAY - play media
 * KEY_PAUSE - pause media
 * KEY_STOP - stop media
@@ -58,7 +58,7 @@ Note that the HT doesn't let you use the EXIT key to exit from a menu, you have 
 * KEY_FF - fast forward media
 
 
-## Sites Listing Key Codes
+# Sites Listing Key Codes
 SamyGo, an old but good site for Samsung key codes:
 https://wiki.samygo.tv/index.php?title=Key_codes
 
