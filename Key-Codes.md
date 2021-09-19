@@ -57,7 +57,7 @@ Note that the HT doesn't let you use the EXIT key to exit from a menu, you have 
 * KEY_REWIND - rewind media
 * KEY_FF - fast forward media
 
-## Full Remote Control Key Code List for D-Series
+## Full Remote Control Key Code List for D-Series TV
 
 Key layout taken from a AA59-00465A remote control as supplied with a UED5000 TV
 
@@ -100,6 +100,47 @@ Key layout taken from a AA59-00465A remote control as supplied with a UED5000 TV
 | Record | KEY_REC |  |
 | Play | KEY_PLAY |  |
 | Stop | KEY_STOP |  |
+
+
+## Full Remote Control Key Code List for D-Series HT
+
+Key layout taken from a AH59-00xxxA remote control as supplied with a HT-D5500 Home Theater
+
+| Remote Key | Key Code | Notes |
+| ------- | ----------- | ------- |
+| POWER | BD_KEY_POWEROFF | Power on only via HDMI-CEC or IR |
+| SOURCE | ? |  |
+| HDMI | ? |  |
+| 1...0 | KEY_1...KEY_0 |  |
+| Volume Up | KEY_VOLUP |  |
+| Volume Down | KEY_VOLDOWN |  |
+| MUTE | KEY_MUTE |  |
+| Channel Up | KEY_CHUP |  |
+| Channel Down | KEY_CHDOWN |  |
+| MENU | KEY_MENU |  |
+| MENU | KEY_MENU |  |
+
+| GUIDE | KEY_GUIDE |  |
+| TOOLS | KEY_TOOLS |  |
+| INFO | KEY_INFO |  |
+| RETURN | KEY_RETURN |  |
+| EXIT | KEY_EXIT |  |
+| Up Arrow | KEY_UP |  |
+| Down Arrow | KEY_DOWN |  |
+| Left Arrow | KEY_RIGHT |  |
+| Right Arrow | KEY_EXIT |  |
+| Select | KEY_ENTER |  |
+| A,B,C,D | KEY_RED, KEY_GREEN, KEY_YELLOW, KEY_CYAN |  |
+| Rewind | KEY_REWIND |  |
+| Pause | KEY_PAUSE |  |
+| Fast Fwd | KEY_FF |  |
+| Record | KEY_REC |  |
+| Play | KEY_PLAY |  |
+| Stop | KEY_STOP |  |
+| Eject| KEY_OPEN |  |
+| SMART HUB | KEY_RSS |  |
+| Subtitles | KEY_SUB_TITLE |  |
+
 
 
 
