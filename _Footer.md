@@ -1,1 +1,1 @@
-[Home](Home) | [FAQ](FAQ) | [Key Codes](Key Codes) | [Siri](Siri) | [Shortcuts](Shortcuts)
+[Home](Home) | [FAQ](FAQ) | [Key Codes](Key-Codes) | [Siri](Siri) | [Shortcuts](Shortcuts)
