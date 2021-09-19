@@ -58,7 +58,7 @@ Note that the HT doesn't let you use the EXIT key to exit from a menu, you have 
 * KEY_FF - fast forward media
 
 
-# Sites Listing Key Codes
+## Sites Listing Key Codes
 SamyGo, an old but good site for Samsung key codes:
 https://wiki.samygo.tv/index.php?title=Key_codes
 
