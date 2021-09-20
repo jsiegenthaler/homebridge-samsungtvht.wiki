@@ -3,11 +3,15 @@ The remote control sends key codes to the TV or HT. This Wiki page documents the
 Sometimes the name of the key code does not match the function. Some experimentation is needed to find the key code that works for your TV or HT model. If you find any codes where the key code name and the function differ, please let me know and I will document them here.
 
 ## Multi Key Sequences (Macros)
-The plugin can send multiple key codes in sequence, simply separate the key codes with spaces. A wait(ms) can be used to adapt the wait time between key codes.
+The plugin can send multiple key codes in sequence, simply separate the key codes with spaces. Keys are sent at intervals of 100ms, but can be changed by inserting a wait(ms) in the key code sequence. The ms is optional and defaults to 100ms. 
+
+Thus `KEY_1 wait(100) KEY_2 wait(100) KEY_ENTER` and `KEY_1 wait() KEY_2 wait() KEY_ENTER` and `KEY_1 KEY_2 KEY_ENTER` are the same.
+
+A longer wait can be specified in ms as follows: `KEY_TV wait(200) KEY_1 KEY_2 KEY_ENTER`. The required wait time varies according to the function you are selecting on the TV. Experiment with different wait times to find the most reliable wait time for each TV function.
 
 Examples:
-* "KEY_TV wait(200) KEY_1 wait(100) KEY_2 wait(100) KEY_ENTER" - Send TV 1 2 ENTER to select TV channel 12
-* "KEY_TOOLS wait(100) KEY_DOWN wait(100) KEY_DOWN wait(100) KEY_LEFT wait(100) KEY_ENTER" - Send TOOLS DOWN DOWN LEFT ENTER to select energy saving picture off
+* `KEY_TV wait(200) KEY_1 KEY_2 KEY_ENTER` - Send TV 1 2 ENTER to select TV channel 12. Need to wait 200ms for the TV to switch to TV channels.
+* `KEY_TOOLS KEY_DOWN KEY_DOWN KEY_LEFT KEY_ENTER` - Send TOOLS DOWN DOWN LEFT ENTER to select energy saving to picture off. Can be sent in rapid sequence.
 
 
 
