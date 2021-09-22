@@ -1,6 +1,8 @@
-The remote control sends key codes to the TV or HT. This Wiki page documents the known key codes
+The remote control sends key codes to the TV or HT. This Wiki page documents the known key codes.
 
-Sometimes the name of the key code does not match the function. Some experimentation is needed to find the key code that works for your TV or HT model. If you find any codes where the key code name and the function differ, please let me know and I will document them here.
+Most of the key code names match their function, e.g.: KEY_VOLUP is the Volume Up button.
+
+However sometimes the name of the key code does not match the function. Thus if you can not find the desired key code name, then some experimentation is needed to find the key code that works for your TV or HT model. If you find any codes where the key code name and the function differ, please let me know and I will document them here.
 
 ## Multi Key Sequences (Macros)
 The plugin can send multiple key codes in sequence, simply separate the key codes with spaces. Keys are sent at intervals of 100ms, but can be changed by inserting a wait(ms) in the key code sequence. The ms is optional and defaults to 100ms. 
