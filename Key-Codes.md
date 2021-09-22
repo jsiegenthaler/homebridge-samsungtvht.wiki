@@ -118,6 +118,8 @@ Key layout taken from a AA59-00465A remote control as supplied with a UED5000 TV
 
 ## Extra Key Codes for the D-series TVs
 
+These extra keys are not on the physical Samsung remote control. But they do work, and are especially useful for direct selection of the TV inputs.
+
 | Key Code | Notes |
 | ------- | ----------- |
 | KEY_ESAVING | Energy Saving mode |
@@ -182,6 +184,8 @@ Key layout taken from a AH59-02342A remote control as supplied with a HT-D5500 H
 
 
 ## Extra Key Codes for the D-series HTs
+
+These extra keys are not on the physical Samsung remote control. But they do work.
 
 | Key Code | Notes |
 | ------- | ----------- |
