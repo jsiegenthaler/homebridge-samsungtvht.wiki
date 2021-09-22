@@ -34,7 +34,7 @@ You may find that Scenes may provide you with more natural language control than
 ### Scene Examples for enhanced Siri TV Control
 * **Hey Siri TV Mute**: Create an input called **TV Mute** which sends the key code KEY_MUTE. Create a Scene called **TV Mute**, Configure the TV in the scene to be On, and set to the input Mute.
 
-* **Hey Siri TV Volume Up/Down**: Create two inputs, each called **Volume Up** and **Volume Down**, which send the key code KEY_VOLUP or KEY_VOLDOWN respectively. Create two Scenes: **TV Volume Up** and **TV Volume Down**, Configure the TV in the scene to be On, and set to the input Volume Up or Volume Down.
+* **Hey Siri TV Volume Up/Down**: Create two inputs, each called **Volume Up** and **Volume Down**, which send the key code KEY_VOLUP or KEY_VOLDOWN respectively. Create two Scenes: **TV Volume Up** and **TV Volume Down**, Configure the TV in each scene to be **On**, and set to the input **Volume Up** or **Volume Down** respectively.
 
 
 
