@@ -1,4 +1,5 @@
 # Turning On Directly
+## Turning On via cec-client
 Most of the Samsung TVs (that this plugin work with) switch off their Ethernet port when turned off, so you cannot use a LAN-based remote control to turn them on. The only way to turn the TV on is with HDMI-CEC or an IR remote control.
 If you have Homebridge running on a raspberry pi, you can connect the raspberry pi HDMI port to a spare HDMI-CEC port on your TV, and then use the cec-client to turn the TV on over HDMI-CEC. 
 You can use any cec-client command you like. Useful commands to turn on the TV are:
@@ -12,8 +13,11 @@ You can see what the CEC commands mean on the [CEC-O-MATIC website](https://www.
 
 NOTE: the -s option for the cec-client means that the client sends a single command, and then quits. Experience has shown that the client sometimes may not quit properly, and also doesn't like running multiple instances at the same time. If the cec-client stops responding, you may need to reboot your raspberry pi.
 
-# Turning On via Apple TV
-If you have an Apple TV connected to your TV, you can install the [homebridge-apple-tv-remote](https://github.com/lukasroegner/homebridge-apple-tv-) plugin, and then use a switch in homebridge to turn on (wake) the Apple TV. Homebridge can then be controlled by a curl command.
+## Turning On via homebridge-apple-tv-remote
+## iOS 15
+From iOS 15, released September 2021, the [homebridge-apple-tv-remote](https://github.com/lukasroegner/homebridge-apple-tv-remote) v0.12.2 can no longer connect to the Apple TV. Please contact the author of homebridge-apple-tv-remote for support.
+## iOS 14 and earlier iOS versions
+If you have an Apple TV connected to your TV, you can install the [homebridge-apple-tv-remote](https://github.com/lukasroegner/homebridge-apple-tv-remote) plugin, and then use a switch in homebridge to turn on (wake) the Apple TV. Homebridge can then be controlled by a curl command.
 My curl command for my Apple TV switch on is:
 
 `curl -X PUT http://192.168.x.x:51437/characteristics --header "Content-Type:Application/json" --header "authorization:  xxx-xx-xxx” --data "{ \"characteristics\": [{ \"aid\": 210, \"iid\": 4, \"value\": 1}] }"` 
