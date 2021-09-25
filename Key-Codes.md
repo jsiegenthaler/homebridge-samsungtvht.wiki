@@ -55,7 +55,7 @@ Tested and working on my D5000 TV and my HT-D6500 Home Theater:
 ## Menu and Navigation Control Key Codes
 Tested and working on my D5000 TV and my HT-D6500 Home Theater:
 * `KEY_MENU` - show the menu
-* `KEY_LEFT, KEY_RIGHT, KEY_UP, KEY_DOWN` - the navigation arrow buttons
+* `KEY_LEFT`, `KEY_RIGHT`, `KEY_UP`, `KEY_DOWN` - the navigation arrow buttons
 * `KEY_ENTER` - select a current item
 * `KEY_TOOLS` - show the tools popup screen
 * `KEY_INFO` - show the info popup screen
