@@ -45,9 +45,9 @@ If you are unsure what your system ping response is, put Homebridge in Debug Mod
 
 ## Windows Ping Command and Response, TV is OFF
 
-`[25/09/2021, 07:57:12] [Samsung TV HT] powerStateMonitor: Samsung TV DEV pinging device with ping -n 2 -w 20 192.168.0.x`
+`[25/09/2021, 07:57:12] [Samsung TV HT] powerStateMonitor: TV pinging device with ping -n 2 -w 20 192.168.0.x`
 
-`[25/09/2021, 07:57:13] [Samsung TV HT] powerStateMonitor: Samsung TV DEV ping response: `
+`[25/09/2021, 07:57:13] [Samsung TV HT] powerStateMonitor: TV ping response: `
 
 `Pinging 192.168.0.150 with 32 bytes of data:`
 
