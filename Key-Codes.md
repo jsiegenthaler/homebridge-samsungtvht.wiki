@@ -81,7 +81,7 @@ Key layout taken from a AA59-00465A remote control as supplied with a UED5000 TV
 | POWER | `KEY_POWEROFF` | Power on only via HDMI-CEC or IR |
 | SOURCE | `KEY_SOURCE` |  |
 | HDMI | `KEY_HDMI` |  |
-| 1...0 | `KEY_1` ... `KEY_0` |  |
+| 1...0 | `KEY_1` ... `KEY_0` | The number keys |
 | TTX/MIX | `KEY_TTX_MIX` |  |
 | PRE-CH | `KEY_PRECH` |  |
 | Volume Up | `KEY_VOLUP` |  |
@@ -144,7 +144,7 @@ Key layout taken from a AH59-02342A remote control as supplied with a HT-D5500 H
 | TV | ? | Only used to select device for remote button presses |
 | Eject | `KEY_OPEN` |  |
 | SLEEP | `KEY_SLEEP` |  |
-| 1...0 | `KEY_1` ... `KEY_0` |  |
+| 1...0 | `KEY_1` ... `KEY_0` | The number keys  |
 | FULL SCREEN | `BD_KEY_FULLSCREEN` or `KEY_CALLER_ID` |  |
 | REPEAT | ? |  |
 | Rewind | `KEY_REWIND` |  |
