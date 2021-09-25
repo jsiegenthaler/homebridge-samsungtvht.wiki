@@ -36,9 +36,11 @@ If you are unsure what your system ping response is, put Homebridge in Debug Mod
 `[25/09/2021, 07:40:19] [Samsung TV HT] powerStateMonitor: TV pinging device with ping -c 1 -w 20 192.168.0.x`
 
 `[25/09/2021, 07:40:19] [Samsung TV HT] powerStateMonitor: TV ping response: PING 192.168.0.x (192.168.0.x) 56(84) bytes of data.`
+
 `From 192.168.0.100 icmp_seq=1 Destination Host Unreachable`
 
 `--- 192.168.0.150 ping statistics ---`
+
 `1 packets transmitted, 0 received, +1 errors, 100% packet loss, time 0ms`
 
 ## Windows Ping Command and Response, TV is OFF
@@ -46,10 +48,14 @@ If you are unsure what your system ping response is, put Homebridge in Debug Mod
 `[25/09/2021, 07:57:12] [Samsung TV HT] powerStateMonitor: Samsung TV DEV pinging device with ping -n 2 -w 20 192.168.0.x`
 
 `[25/09/2021, 07:57:13] [Samsung TV HT] powerStateMonitor: Samsung TV DEV ping response: `
+
 `Pinging 192.168.0.150 with 32 bytes of data:`
+
 `Request timed out.`
+
 `Request timed out.`
 
 `Ping statistics for 192.168.0.150:`
-    `Packets: Sent = 2, Received = 0, Lost = 2 (100% loss),`
+
+`    Packets: Sent = 2, Received = 0, Lost = 2 (100% loss),`
 
