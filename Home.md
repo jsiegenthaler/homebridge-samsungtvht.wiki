@@ -9,7 +9,7 @@ Frequently asked questions. And their answers, of course.
 How to decode your Samsung TV or HT model number
 
 # [Power Control](Power-Control) 
-How to turn and off on your Samsung TV or HT using this plugin
+How to turn Samsung TV or HT on or off and detect power state using this plugin
 
 # [Key Codes](Key-Codes)
 This section of the Wiki provides a reference to known TV and HT key codes
