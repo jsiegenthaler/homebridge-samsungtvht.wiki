@@ -31,7 +31,7 @@ Turning off the TV can happen via the remote control command over the LAN. The m
 * HT: BD_KEY_POWER
 
 # Detecting Current Power State
-The plugin uses pings to determine if the network power is responding, and thus if the TV or HT is turned on. It parses the text in the ping response to see if the device is responding. The response, and thus the text to parse, varies by system. Examples are given to detect the text in the ping statistics, see the Linux and Windows examples below.
+The plugin uses pings to determine if the network power is responding, and thus if the TV or HT is turned on. It parses the text in the ping response to see if the device is responding. The ping response, and thus the text to parse for `pingResponseOn` and `pingResponseOff`, varies by operating system. Examples are given to detect the text in the ping statistics, see the Linux and Windows examples below.
 
 If you are unsure what your system ping response is, put Homebridge in Debug Mode and restart. The plugin will log the ping commands and responses.
 
