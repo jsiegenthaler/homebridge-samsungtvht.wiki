@@ -27,33 +27,24 @@ Turning off the TV can happen via the remote control command over the LAN. The m
 * HT: BD_KEY_POWER
 
 # Detecting Current Power State
-The plugin uses pings to determine if the network power is responding, and thus if the TV or HT is turned on. It parses the text in the ping response to see if the device is responding. The response, and thus the text to parse, varies by system, Linux and Windows examples are shown below.
+The plugin uses pings to determine if the network power is responding, and thus if the TV or HT is turned on. It parses the text in the ping response to see if the device is responding. The response, and thus the text to parse, varies by system. Examples are given to detect the text in the ping statistics, see the Linux and Windows examples below.
 
 If you are unsure what your system ping response is, put Homebridge in Debug Mode and restart. The plugin will log the ping commands and responses.
 
-## Linux Ping Command and Response, TV is OFF
+## Linux Ping Response
 
-`[25/09/2021, 07:40:19] [Samsung TV HT] powerStateMonitor: TV pinging device with ping -c 1 -w 20 192.168.0.x`
+### TV is ON
+`1 packets transmitted, 1 received, 0% packet loss, time 0ms`
 
-`[25/09/2021, 07:40:19] [Samsung TV HT] powerStateMonitor: TV ping response: PING 192.168.0.x (192.168.0.x) 56(84) bytes of data.`
-
-`From 192.168.0.100 icmp_seq=1 Destination Host Unreachable`
-
-`--- 192.168.0.150 ping statistics ---`
-
+### TV is OFF
 `1 packets transmitted, 0 received, +1 errors, 100% packet loss, time 0ms`
 
-## Windows Ping Command and Response, TV is OFF
 
-`[25/09/2021, 07:57:12] [Samsung TV HT] powerStateMonitor: TV pinging device with ping -n 1 -w 20 192.168.0.x`
+## Windows Ping Response
 
-`[25/09/2021, 07:57:13] [Samsung TV HT] powerStateMonitor: TV ping response: `
+### TV is ON
+`    Packets: Sent = 1, Received = 1, Lost = 0 (0% loss),`
 
-`Pinging 192.168.0.150 with 32 bytes of data:`
-
-`Request timed out.`
-
-`Ping statistics for 192.168.0.150:`
-
-`    Packets: Sent = 1, Received = 0, Lost = 2 (100% loss),`
+### TV is OFF
+`    Packets: Sent = 1, Received = 0, Lost = 1 (100% loss),`
 
