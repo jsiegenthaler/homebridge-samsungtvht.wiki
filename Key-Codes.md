@@ -108,7 +108,7 @@ Key layout taken from a AA59-00465A remote control as supplied with a UED5000 TV
 | DUALI-II | ? |  |
 | E-MANUAL | ? |  |
 | P-SIZE | `KEY_PICTURE_SIZE` |  |
-| AD/SUBT. | `KEY_AD` or `KEY_CAPTION` | Notified by a user, untested by Author |
+| AD/SUBT. | `KEY_AD` or `KEY_CAPTION` | |
 | Rewind | `KEY_REWIND` |  |
 | Pause | `KEY_PAUSE` |  |
 | Fast Fwd | `KEY_FF` |  |
@@ -140,8 +140,8 @@ Key layout taken from a AH59-02342A remote control as supplied with a HT-D5500 H
 | ------- | ----------- | ------- |
 | POWER | `BD_KEY_POWER` | Power on only via HDMI-CEC or IR |
 | SOURCE | ? |  |
-| BD | ? | Only used to select device for remote button presses |
-| TV | ? | Only used to select device for remote button presses |
+| BD | -- | Selects target device on remote. Does not send a key code |
+| TV | -- | Selects target device on remote. Does not send a key code |
 | Eject | `KEY_OPEN` |  |
 | SLEEP | `KEY_SLEEP` |  |
 | 1...0 | `KEY_1` ... `KEY_0` | The number keys  |
