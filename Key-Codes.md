@@ -108,7 +108,7 @@ Key layout taken from a AA59-00465A remote control as supplied with a UED5000 TV
 | DUAL-II | ? |  |
 | E-MANUAL | ? |  |
 | P-SIZE | `KEY_PICTURE_SIZE` |  |
-| AD/SUBT. | ? |  |
+| AD/SUBT. | `KEY_AD` or `KEY_CAPTION` | Notified by a user, untested by Author |
 | Rewind | `KEY_REWIND` |  |
 | Pause | `KEY_PAUSE` |  |
 | Fast Fwd | `KEY_FF` |  |
