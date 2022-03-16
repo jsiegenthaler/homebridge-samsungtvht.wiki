@@ -105,7 +105,7 @@ Key layout taken from a AA59-00465A remote control as supplied with a UED5000 TV
 | A,B,C,D | `KEY_RED`, `KEY_GREEN`, `KEY_YELLOW`, `KEY_CYAN` |  |
 | P.MODE | `KEY_PMODE` |  |
 | SRS | `KEY_SRS` |  |
-| DUAL-II | ? |  |
+| DUALI-II | ? |  |
 | E-MANUAL | ? |  |
 | P-SIZE | `KEY_PICTURE_SIZE` |  |
 | AD/SUBT. | `KEY_AD` or `KEY_CAPTION` | Notified by a user, untested by Author |
