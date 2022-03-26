@@ -106,7 +106,7 @@ Key layout taken from a AA59-00465A remote control as supplied with a UED5000 TV
 | P.MODE | `KEY_PMODE` |  |
 | SRS | `KEY_SRS` |  |
 | DUALI-II | ? |  |
-| E-MANUAL | ? |  |
+| E-MANUAL | `KEY_TOPMENU` |  |
 | P-SIZE | `KEY_PICTURE_SIZE` |  |
 | AD/SUBT. | `KEY_AD` or `KEY_CAPTION` | |
 | Rewind | `KEY_REWIND` |  |
