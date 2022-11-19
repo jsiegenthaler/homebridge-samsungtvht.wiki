@@ -19,8 +19,16 @@ Displays initially as **Get Accessory State**. Tap on `Accessory State` to selec
 #### Active
 Power state, On or Off. See https://developers.homebridge.io/#/characteristic/Active
 
+#### Active Identifier
+The selected channel, 0 is the first in the list, 1 the next, and so on. Always returns 0. See https://developers.homebridge.io/#/characteristic/ActiveIdentifier 
+
+#### Closed Captions
+The closed captions state, either 0 (DISABLED) or 1 (ENABLED). Always returns 0. See https://developers.homebridge.io/#/characteristic/ClosedCaptions
+
 #### Configured Name
 The accessory name. See https://developers.homebridge.io/#/characteristic/ConfiguredName
+#### Current Media State
+The accessory current media state, either 0 (PLAY), 1 (PAUSE), 2 (STOP) or 4 (LOADING). Always returns 2. See https://developers.homebridge.io/#/characteristic/CurrentMediaState
 
 #### Name
 The accessory name as at last restart of Homebridge. See https://developers.homebridge.io/#/characteristic/Name
@@ -34,20 +42,13 @@ Remote control keys sent by the Apple TV Remote. For control only. If Shortcuts 
 #### Sleep Discovery Mode
 Always 1 (ALWAYS_DISCOVERABLE). See https://developers.homebridge.io/#/characteristic/SleepDiscoveryMode
 
+#### Target Media State
+The accessory target media state, follows current media state. Always returns 2. See https://developers.homebridge.io/#/characteristic/TargetMediaState
+
+
 ### Characteristic States currently not supported by the samsungtvht Plugin:
 These characteristics cannot be supported as the plugin has no ability to read the status of the TV or home theater. the characteristics always return default values.
 
-#### Active Identifier
-The selected channel, 0 is the first in the list, 1 the next, and so on. Always returns 0. See https://developers.homebridge.io/#/characteristic/ActiveIdentifier 
-
-#### Closed Captions
-The closed captions state, either 0 (DISABLED) or 1 (ENABLED). Always returns 0. See https://developers.homebridge.io/#/characteristic/ClosedCaptions
-
-#### Current Media State
-The accessory current media state, either 0 (PLAY), 1 (PAUSE), 2 (STOP) or 4 (LOADING). Always returns 2. See https://developers.homebridge.io/#/characteristic/CurrentMediaState
-
-#### Target Media State
-The accessory target media state, follows current media state. Always returns 2. See https://developers.homebridge.io/#/characteristic/TargetMediaState
 
 ## Action: Control HomeName (Controlling the TV or HT)
 Displays initially as **Set Scenes and Accessories**. Tap on `Scenes and Accessories` to select the desired accessory.
