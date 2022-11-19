@@ -20,15 +20,15 @@ Displays initially as **Get Accessory State**. Tap on `Accessory State` to selec
 Power state, On or Off. See https://developers.homebridge.io/#/characteristic/Active
 
 #### Active Identifier
-The selected channel, 0 is the first in the list, 1 the next, and so on. Always returns 0. See https://developers.homebridge.io/#/characteristic/ActiveIdentifier 
-
-#### Closed Captions
-The closed captions state, either 0 (DISABLED) or 1 (ENABLED). Always returns 0. See https://developers.homebridge.io/#/characteristic/ClosedCaptions
+The selected channel, 0 is the first in the list, 1 the next, and so on. Returns the value of the currently selected input in the Home app, this may not be the same as the current input on the TV, as the plugin cannot read the TV status. See https://developers.homebridge.io/#/characteristic/ActiveIdentifier 
 
 #### Configured Name
 The accessory name. See https://developers.homebridge.io/#/characteristic/ConfiguredName
+
 #### Current Media State
-The accessory current media state, either 0 (PLAY), 1 (PAUSE), 2 (STOP) or 4 (LOADING). Always returns 2. See https://developers.homebridge.io/#/characteristic/CurrentMediaState
+The accessory current media state, one of 0 (PLAY), 1 (PAUSE), 2 (STOP) or 4 (LOADING). Always returns 2 as the plugin cannot read the TV media status. See https://developers.homebridge.io/#/characteristic/CurrentMediaState
+
+
 
 #### Name
 The accessory name as at last restart of Homebridge. See https://developers.homebridge.io/#/characteristic/Name
@@ -43,7 +43,7 @@ Remote control keys sent by the Apple TV Remote. For control only. If Shortcuts 
 Always 1 (ALWAYS_DISCOVERABLE). See https://developers.homebridge.io/#/characteristic/SleepDiscoveryMode
 
 #### Target Media State
-The accessory target media state, follows current media state. Always returns 2. See https://developers.homebridge.io/#/characteristic/TargetMediaState
+The accessory target media state. Always returns 2 as the plugin cannot read the TV media status. See https://developers.homebridge.io/#/characteristic/TargetMediaState
 
 
 ### Characteristic States currently not supported by the samsungtvht Plugin:
