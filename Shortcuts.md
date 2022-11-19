@@ -13,22 +13,19 @@ To see the available actions, search for **Home** in the Shortcuts app or the Ho
 
 
 ## Action: Get the state of HomeName (Reading the TV or HT state)
-Displays initially as **Get Accessory State**. Tap on `Accessory State` to select the desired accessory, then select on the displayed characteristic to select the desired characteristic. Supported accessory characteristics for the TV or HT are:
+Displays initially as **Get Accessory State**. Tap on `Accessory State` to select the desired accessory, then select on the displayed characteristic to select the desired characteristic. The plugin has no ability to read the status of the TV or home theater, thus some the characteristics always return default values. Supported accessory characteristics for the TV or HT are:
 
-### Characteristic States currently supported by the samsungtvht Plugin:
 #### Active
 Power state, On or Off. See https://developers.homebridge.io/#/characteristic/Active
 
 #### Active Identifier
-The selected channel, 0 is the first in the list, 1 the next, and so on. Returns the value of the currently selected input in the Home app, this may not be the same as the current input on the TV, as the plugin cannot read the TV status. See https://developers.homebridge.io/#/characteristic/ActiveIdentifier 
+The selected TV input, 0 is the first input in the list, 1 the next, and so on. Returns the value of the currently selected input in the Home app, this may not be the same as the current input on the TV, as the plugin cannot read the TV status. See https://developers.homebridge.io/#/characteristic/ActiveIdentifier 
 
 #### Configured Name
 The accessory name. See https://developers.homebridge.io/#/characteristic/ConfiguredName
 
 #### Current Media State
-The accessory current media state, one of 0 (PLAY), 1 (PAUSE), 2 (STOP) or 4 (LOADING). Always returns 2 as the plugin cannot read the TV media status. See https://developers.homebridge.io/#/characteristic/CurrentMediaState
-
-
+The accessory current media state, one of 0 (PLAY), 1 (PAUSE), 2 (STOP), 4 (LOADING) or 5 (INTERRUPTED). Always returns 2 as the plugin cannot read the TV media status. See https://developers.homebridge.io/#/characteristic/CurrentMediaState
 
 #### Name
 The accessory name as at last restart of Homebridge. See https://developers.homebridge.io/#/characteristic/Name
@@ -43,11 +40,8 @@ Remote control keys sent by the Apple TV Remote. For control only. If Shortcuts 
 Always 1 (ALWAYS_DISCOVERABLE). See https://developers.homebridge.io/#/characteristic/SleepDiscoveryMode
 
 #### Target Media State
-The accessory target media state. Always returns 2 as the plugin cannot read the TV media status. See https://developers.homebridge.io/#/characteristic/TargetMediaState
+The accessory target media state, one of 0 (PLAY), 1 (PAUSE) or 2 (STOP). Always returns 2 as the plugin cannot read the TV media status. See https://developers.homebridge.io/#/characteristic/TargetMediaState
 
-
-### Characteristic States currently not supported by the samsungtvht Plugin:
-These characteristics cannot be supported as the plugin has no ability to read the status of the TV or home theater. the characteristics always return default values.
 
 
 ## Action: Control HomeName (Controlling the TV or HT)
