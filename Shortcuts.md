@@ -44,13 +44,10 @@ The selected channel, 0 is the first in the list, 1 the next, and so on. Always 
 The closed captions state, either 0 (DISABLED) or 1 (ENABLED). Always returns 0. See https://developers.homebridge.io/#/characteristic/ClosedCaptions
 
 #### Current Media State
-The accessory current media state, either 0 (PLAY), 1 (PAUSE), 2 (STOP) or 4 (LOADING). Always returns 0. See https://developers.homebridge.io/#/characteristic/CurrentMediaState
-
-#### Picture Mode
-The accessory picture mode, Always returns 1 (STANDARD). See https://developers.homebridge.io/#/characteristic/PictureMode
+The accessory current media state, either 0 (PLAY), 1 (PAUSE), 2 (STOP) or 4 (LOADING). Always returns 2. See https://developers.homebridge.io/#/characteristic/CurrentMediaState
 
 #### Target Media State
-The accessory target media state, follows current media state. Always returns 0. See https://developers.homebridge.io/#/characteristic/TargetMediaState
+The accessory target media state, follows current media state. Always returns 2. See https://developers.homebridge.io/#/characteristic/TargetMediaState
 
 ## Action: Control HomeName (Controlling the TV or HT)
 Displays initially as **Set Scenes and Accessories**. Tap on `Scenes and Accessories` to select the desired accessory.
