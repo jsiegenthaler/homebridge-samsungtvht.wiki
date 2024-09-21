@@ -6,7 +6,7 @@ Within a series of TVs, Samsung also made low-budget models with reduced hardwar
 Known low-budget models are: C6200, D450x, E450x, F4000
 
 ## Where can I find key codes for my Samsung TV or HT?
-In the Wiki [Key Code](Key-Code) page.
+In the Wiki [Key Codes](Key-Codes) page.
 
 ## Why can I not turn on my Samsung TV or HT using a key code?
 The Samsung TV and HT models made before 2015 turn off their Ethernet LAN port (or Wifi, if equipped) when the TV or HT is turned off.
