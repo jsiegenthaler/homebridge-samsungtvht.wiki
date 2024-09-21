@@ -1,5 +1,5 @@
 The TV and HT state can be read and controlled in the iOS Shortcuts app and in the Home app. I have added as many characteristics as possible to 
-provide for maximum flexibility. Please note that the descriptions below are written for iOS 15.6, older iOS version may have slightly different displayed text.
+provide for maximum flexibility. Please note that the descriptions below are written for iOS 15.6, and last updated for iOS 18. Older iOS versions before 15.6 may have slightly different displayed text.
 
 ## Supported Shortcut Actions
 The shortcut actions supported for a TV accessory are:
@@ -27,8 +27,10 @@ The accessory name. See https://developers.homebridge.io/#/characteristic/Config
 #### Current Media State
 The accessory current media state, one of 0 (PLAY), 1 (PAUSE), 2 (STOP), 4 (LOADING) or 5 (INTERRUPTED). Always returns 2 as the plugin cannot read the TV media status. See https://developers.homebridge.io/#/characteristic/CurrentMediaState
 
-#### Name
+#### Name **
 The accessory name as at last restart of Homebridge. See https://developers.homebridge.io/#/characteristic/Name
+
+** Note: no longer displayed in Shortcuts in iOS 18.
 
 #### Power Mode Selection
 Menu command sent by the accessory. For control only. If Shortcuts tries to get the state of this characteristic then the error `Operation is not supported` is displayed. See https://developers.homebridge.io/#/characteristic/PowerModeSelection
@@ -39,9 +41,10 @@ Remote control keys sent by the Apple TV Remote. For control only. If Shortcuts 
 #### Sleep Discovery Mode
 Always 1 (ALWAYS_DISCOVERABLE). See https://developers.homebridge.io/#/characteristic/SleepDiscoveryMode
 
-#### Target Media State
+#### Target Media State **
 The accessory target media state, one of 0 (PLAY), 1 (PAUSE) or 2 (STOP). Always returns 2 as the plugin cannot read the TV media status. See https://developers.homebridge.io/#/characteristic/TargetMediaState
 
+** Note: no longer displayed in Shortcuts in iOS 18.
 
 
 ## Action: Control HomeName (Controlling the TV or HT)
@@ -65,4 +68,4 @@ In the Shortcuts app, search for **Apple TV Remote** then select **Show Remote C
 
 Running the action **Show remote control for (Apple TV)** will open the iOS remote control. `Apple TV` is shown to indicate you should select an Apple TV, but you do not have to. Leave the Apple TV input empty, or pass an empty Magic Variable to open the remote control with the last used device selected.
 
-NOTE: was working in iOS 14, appears to be broken in iOS 15. When running **Show remote control for (Apple TV)** with no Apple TV selected, an error is displayed: `Could Not Run Show Remote Control - An unknown error occurred`
+NOTE: Show Remote Control with no Apple TV selected works in iOS 14 and iOS 18. It does not work in iOS 15/16/17: when running **Show remote control for (Apple TV)** with no Apple TV selected, an error is displayed: `Could Not Run Show Remote Control - An unknown error occurred`
