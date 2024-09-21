@@ -18,7 +18,7 @@ Displays initially as **Get (Accessory State) in (HomeName)**. Tap on `Accessory
 Power state, On or Off. See https://developers.homebridge.io/#/characteristic/Active
 
 #### Active Identifier
-The selected TV input, 0 is the first input in the list, 1 the next, and so on. Returns the value of the currently selected input in the Home app, this may not be the same as the current input on the TV, as the plugin cannot read the TV status. See https://developers.homebridge.io/#/characteristic/ActiveIdentifier 
+The selected TV input, 0 is the first input in the list, 1 the next, and so on. Returns the value of the currently selected input in the Home app, this may not be the same as the current input on the TV, as the plugin cannot read the TV status. If no input is selected in the Home app, returns 999. See https://developers.homebridge.io/#/characteristic/ActiveIdentifier 
 
 #### Configured Name
 The accessory name. See https://developers.homebridge.io/#/characteristic/ConfiguredName
