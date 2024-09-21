@@ -39,7 +39,7 @@ Remote control keys sent by the Apple TV Remote. For control only. If Shortcuts 
 Always 1 (ALWAYS_DISCOVERABLE). See https://developers.homebridge.io/#/characteristic/SleepDiscoveryMode
 
 #### Status Fault
-Indicates if the plugin has detected a fault or not. See https://developers.homebridge.io/#/characteristic/StatusFault
+Indicates if the plugin has detected a fault or not, returns No for NO_FAULT and Yes for GENERAL_FAULT. See https://developers.homebridge.io/#/characteristic/StatusFault
 
 #### Target Media State **
 The accessory target media state, one of 0 (PLAY), 1 (PAUSE) or 2 (STOP). Always returns 2 as the plugin cannot read the TV media status. See https://developers.homebridge.io/#/characteristic/TargetMediaState
