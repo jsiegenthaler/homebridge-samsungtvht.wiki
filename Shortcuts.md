@@ -4,8 +4,10 @@ provide for maximum flexibility. Please note that the descriptions below are wri
 ## Supported Shortcut Actions
 The shortcut actions supported for a TV accessory are:
 
-* Get state
-* Control Home
+* Get state - Gets the state of a Home accessory
+* Control Home - Set the state of your home
+* Toggle Accessory or Scene - Toggles the state of the specified accessory or scene
+* Show Remote Control - Shows the Apple TV remote in Control
 
 Shortcut actions are part of the iOS operating system and are thus under the control of Apple. Only Apple can add more actions.
 
@@ -77,6 +79,10 @@ The power button. Power state, On or Off. See https://developers.homebridge.io/#
 The channel list (also known as input list). In the channel list, the Active Identifier 0 is the first in the list, 1 the next, and so on. See https://developers.homebridge.io/#/characteristic/ActiveIdentifier
 
 Note that you can send any key code from the Input list, so feel free to be creative and configure key codes such as KEY_MUTE, KEY_VOLUP, KEY_VOLDOWN as inputs. See the Wiki [Siri](Siri) page for more creative information on how to control your TV or HT using scenes.
+
+## Action: Toggle Accessory or Scene
+The Samsung TV or HT can also be toggled: turn on if off, or turn off if on. This is not especially useful.
+
 
 ## Action: Show Remote Control (part of Apple TV Remote)
 The Samsung TV or HT can also be controlled by the iOS Remote Control. 
