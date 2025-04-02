@@ -22,12 +22,12 @@ Power state, On or Off. See https://developers.homebridge.io/#/characteristic/Ac
 #### Active Identifier
 The selected TV input, 1 is the first input in the list, 2 the next, and so on. Returns the value of the currently selected input in the Home app, this may not be the same as the current input on the TV, as the plugin cannot read the TV status. If no input is selected in the Home app, returns 999. See https://developers.homebridge.io/#/characteristic/ActiveIdentifier 
 
-NOTE: No longer available in the Apple Home app as of iOS/iPadOS 18.4. Use another app such as Eve to access this characteristic.
+NOTE: Active Identifier is no longer available in the Apple Home app as of iOS/iPadOS 18.4. Use another app such as Eve to access this characteristic.
 
 #### Configured Name
 The accessory name. See https://developers.homebridge.io/#/characteristic/ConfiguredName
 
-NOTE: No longer available in the Apple Home app as of iOS/iPadOS 18.4. Use another app such as Eve to access this characteristic.
+NOTE: Configured Name is no longer available in the Apple Home app as of iOS/iPadOS 18.4. Use another app such as Eve to access this characteristic.
 
 #### Current Media State
 The accessory current media state, one of 0 (PLAY), 1 (PAUSE), 2 (STOP), 4 (LOADING) or 5 (INTERRUPTED). Always returns 2 as the plugin cannot read the TV media status. See https://developers.homebridge.io/#/characteristic/CurrentMediaState
@@ -35,33 +35,32 @@ The accessory current media state, one of 0 (PLAY), 1 (PAUSE), 2 (STOP), 4 (LOAD
 #### Name
 The accessory name as at last restart of Homebridge. See https://developers.homebridge.io/#/characteristic/Name
 
-NOTE: No longer available in the Apple Home app as of iOS/iPadOS 18.4. Use another app such as Eve to access this characteristic.
+NOTE: Name is no longer available in the Apple Home app as of iOS/iPadOS 18.4. Use another app such as Eve to access this characteristic.
 
 #### Power Mode Selection
 Menu command sent by the accessory. For control only. If Shortcuts tries to get the state of this characteristic then the error `Operation is not supported` is displayed. See https://developers.homebridge.io/#/characteristic/PowerModeSelection
 
-NOTE: No longer available in the Apple Home app as of iOS/iPadOS 18.4. Use another app such as Eve to access this characteristic.
+NOTE: Power Mode Selection is no longer available in the Apple Home app as of iOS/iPadOS 18.4. Use another app such as Eve to access this characteristic.
 
 #### Remote Key
 Remote control keys sent by the Apple TV Remote. For control only. If Shortcuts tries to get the state of this characteristic then the error `Operation is not supported` is displayed. See https://developers.homebridge.io/#/characteristic/RemoteKey
 
-NOTE: No longer available in the Apple Home app as of iOS/iPadOS 18.4. Use another app such as Eve to access this characteristic.
+NOTE: Remote Key is no longer available in the Apple Home app as of iOS/iPadOS 18.4. Use another app such as Eve to access this characteristic.
 
 #### Sleep Discovery Mode
 Always 1 (ALWAYS_DISCOVERABLE). See https://developers.homebridge.io/#/characteristic/SleepDiscoveryMode
 
-NOTE: No longer available in the Apple Home app as of iOS/iPadOS 18.4. Use another app such as Eve to access this characteristic.
+NOTE: Sleep Discovery Mode is no longer available in the Apple Home app as of iOS/iPadOS 18.4. Use another app such as Eve to access this characteristic.
 
 #### Status Fault
 Indicates if the plugin has detected a fault or not, returns No for NO_FAULT and Yes for GENERAL_FAULT. See https://developers.homebridge.io/#/characteristic/StatusFault
 
-NOTE: No longer available in the Apple Home app as of iOS/iPadOS 18.4. Use another app such as Eve to access this characteristic.
+NOTE: Status Fault is no longer available in the Apple Home app as of iOS/iPadOS 18.4. Use another app such as Eve to access this characteristic.
 
 #### Target Media State
 The accessory target media state, one of 0 (PLAY), 1 (PAUSE) or 2 (STOP). Always returns 2 as the plugin cannot read the TV media status. See https://developers.homebridge.io/#/characteristic/TargetMediaState
 
-NOTE: No longer available in the Apple Home app as of iOS/iPadOS 18.4. Use another app such as Eve to access this characteristic.
-NOTE: No longer displayed in Shortcuts in iOS 18.
+NOTE: Target Media State is no longer available in the Apple Home app as of iOS/iPadOS 18.4. Use another app such as Eve to access this characteristic.
 
 
 ## Action: Control Home (Controlling the TV or HT)
