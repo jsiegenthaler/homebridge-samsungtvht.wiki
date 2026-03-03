@@ -27,6 +27,9 @@ Cycle through inputs with each press:
 
 NOTE: Each press of the SOURCE button (sending of `KEY_SOURCE`) cycles to the next input source. To do the same in the Apple Home app, you need two SOURCE inputs, so that you can select one and then the other. Name them something like Source and Source Next.
 
+### Using the Remote Control to change Source
+The Apple Remote Control has no button to change the TV source. However, many Samsung TVs have no playback or pause capability, and so the Play/Pause button is essentially unused. By mapping the `KEY_SOURCE` or `KEY_HDMI` key codes to the Play/Pause button, you can create an easy way to cycle through the TV inputs. The cursor buttons on the remote can be used for navigation within the source list, and the Select button can be used to select the source. This allows for easy input selection from the remote control, without having to open the Home app.
+
 ### Navigation of Source Menu
 Alternative configuration of inputs to allow navigation and selection of any source:
 * `KEY_SOURCE` - name the input "Source"
